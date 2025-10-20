@@ -1,0 +1,15 @@
+# Sensitive or confidential documents
+*-confidential.*
+*-private.*
+*-draft.*
+
+# Temporary files
+*.tmp
+.DS_Store
+*~
+
+# Personal notes
+*-notes.md
+
+# Executive session materials (until approved for archive)
+*executive-session*
